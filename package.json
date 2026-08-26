@@ -1,0 +1,9 @@
+{
+  "name": "devtooler-hooks",
+  "version": "1.0.0",
+  "description": "Hooks extracted from a personal project (DevTooler): GitHub Gist sync, GitHub-repo-as-backend, keyboard shortcuts.",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
